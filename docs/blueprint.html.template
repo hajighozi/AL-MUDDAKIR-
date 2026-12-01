@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- Dihasilkan oleh Pandoc. Sumber editorial dan perintah pembaruan ada di docs/BLUEPRINT_RAUDHAHS_DOME_SUMATERA.md. -->
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Rancangan pendidikan, spesifikasi produk, dan rencana uji prototipe sekolah digital Raudhah’s Dome Sumatera.">
+  <title>$pagetitle$ · Throwbadly Project</title>
+  <link rel="stylesheet" href="../assets/academy.css">
+  <link rel="stylesheet" href="../assets/blueprint.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Langsung ke isi blueprint</a>
+  <header class="site-header">
+    <div class="container blueprint-nav">
+      <strong>Throwbadly Project</strong>
+      <a class="button button-outline" href="../audit/index.html">Audit Raudhah’s Dome</a>
+    </div>
+  </header>
+  <main class="container blueprint" id="main">
+    <header class="blueprint-hero">
+      <h1>$title$</h1>
+      <p>$subtitle$</p>
+    </header>
+    <div class="blueprint-layout">
+      <nav class="blueprint-toc" aria-label="Daftar isi blueprint">
+        <h2>Daftar isi</h2>
+        $table-of-contents$
+        <a href="../docs/BLUEPRINT_RAUDHAHS_DOME_SUMATERA.md" download>Unduh sumber Markdown</a>
+      </nav>
+      <article class="blueprint-content" aria-label="Isi blueprint">
+        $body$
+      </article>
+    </div>
+  </main>
+</body>
+</html>

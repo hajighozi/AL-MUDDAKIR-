@@ -1,0 +1,1376 @@
+<!doctype html>
+<!-- Dihasilkan oleh Pandoc. Sumber editorial dan perintah pembaruan ada di docs/BLUEPRINT_RAUDHAHS_DOME_SUMATERA.md. -->
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Rancangan pendidikan, spesifikasi produk, dan rencana uji prototipe sekolah digital Raudhah’s Dome Sumatera.">
+  <title>Blueprint Prototipe Sekolah Digital Raudhah’s Dome Sumatera · Throwbadly Project</title>
+  <link rel="stylesheet" href="../assets/academy.css">
+  <link rel="stylesheet" href="../assets/blueprint.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Langsung ke isi blueprint</a>
+  <header class="site-header">
+    <div class="container blueprint-nav">
+      <strong>Throwbadly Project</strong>
+      <a class="button button-outline" href="../audit/index.html">Audit Raudhah’s Dome</a>
+    </div>
+  </header>
+  <main class="container blueprint" id="main">
+    <header class="blueprint-hero">
+      <h1>Blueprint Prototipe Sekolah Digital Raudhah’s Dome
+Sumatera</h1>
+      <p>Rancangan pendidikan, spesifikasi produk, dan rencana uji untuk
+penyunting, murabbi, perancang produk, serta programmer.</p>
+    </header>
+    <div class="blueprint-layout">
+      <nav class="blueprint-toc" aria-label="Daftar isi blueprint">
+        <h2>Daftar isi</h2>
+        <ul>
+        <li><a href="#ringkasan-eksekutif"
+        id="toc-ringkasan-eksekutif">Ringkasan eksekutif</a></li>
+        <li><a href="#tujuan-dan-cakupan"
+        id="toc-tujuan-dan-cakupan">Tujuan dan cakupan</a></li>
+        <li><a href="#lima-ranah-iqra" id="toc-lima-ranah-iqra">Lima
+        Ranah IQRA’</a></li>
+        <li><a href="#alur-pembelajaran-dan-penilaian"
+        id="toc-alur-pembelajaran-dan-penilaian">Alur pembelajaran dan
+        penilaian</a></li>
+        <li><a href="#dua-belas-siklus-tahun-pertama"
+        id="toc-dua-belas-siklus-tahun-pertama">Dua belas siklus tahun
+        pertama</a></li>
+        <li><a href="#contoh-unit-belajar-padang-longang"
+        id="toc-contoh-unit-belajar-padang-longang">Contoh unit belajar
+        · Padang Longang</a></li>
+        <li><a href="#arsitektur-prototipe-dan-pilihan-media"
+        id="toc-arsitektur-prototipe-dan-pilihan-media">Arsitektur
+        prototipe dan pilihan media</a></li>
+        <li><a href="#model-data-asal-usul-materi-dan-integrasi-m0m7"
+        id="toc-model-data-asal-usul-materi-dan-integrasi-m0m7">Model
+        data, asal-usul materi, dan integrasi M0–M7</a></li>
+        <li><a
+        href="#pembelajaran-luring-aksesibilitas-dan-pelindungan-data"
+        id="toc-pembelajaran-luring-aksesibilitas-dan-pelindungan-data">Pembelajaran
+        luring, aksesibilitas, dan pelindungan data</a></li>
+        <li><a href="#uji-penerimaan-programmer"
+        id="toc-uji-penerimaan-programmer">Uji penerimaan
+        programmer</a></li>
+        <li><a href="#alur-layar-dan-paket-kerja-awal"
+        id="toc-alur-layar-dan-paket-kerja-awal">Alur layar dan paket
+        kerja awal</a></li>
+        <li><a href="#istilah-kerja" id="toc-istilah-kerja">Istilah
+        kerja</a></li>
+        <li><a href="#brief-editorial-dan-kewenangan-penerbitan"
+        id="toc-brief-editorial-dan-kewenangan-penerbitan">Brief
+        editorial dan kewenangan penerbitan</a></li>
+        <li><a href="#kesiapan-produk-dan-urutan-pengerjaan"
+        id="toc-kesiapan-produk-dan-urutan-pengerjaan">Kesiapan produk
+        dan urutan pengerjaan</a></li>
+        <li><a href="#rencana-percontohan-dan-evaluasi"
+        id="toc-rencana-percontohan-dan-evaluasi">Rencana percontohan
+        dan evaluasi</a></li>
+        <li><a href="#risiko-operasional-dan-perlindungan-peserta"
+        id="toc-risiko-operasional-dan-perlindungan-peserta">Risiko
+        operasional dan perlindungan peserta</a></li>
+        <li><a href="#paket-serah-terima"
+        id="toc-paket-serah-terima">Paket serah terima</a></li>
+        <li><a href="#rujukan-dan-pemeliharaan-dokumen"
+        id="toc-rujukan-dan-pemeliharaan-dokumen">Rujukan dan
+        pemeliharaan dokumen</a></li>
+        </ul>
+        <a href="../docs/BLUEPRINT_RAUDHAHS_DOME_SUMATERA.md" download>Unduh sumber Markdown</a>
+      </nav>
+      <article class="blueprint-content" aria-label="Isi blueprint">
+        <h2 id="ringkasan-eksekutif">Ringkasan eksekutif</h2>
+        <p><strong>Edisi 0.1 · 1 Desember 2026 · Draf untuk telaah
+        editorial dan teknis</strong></p>
+        <p><strong>Raudhah’s Dome Sumatera</strong> adalah rancangan
+        pendidikan Throwbadly Project yang menyatukan ketelitian membaca
+        sumber, pembinaan adab, dan pelayanan bagi warga. Prototipe
+        digital membantu murabbi menyediakan rujukan, latihan, serta
+        bahan dialog. Al Muddakir Academy menjadi pintu tahap IQRA’ yang
+        bisa digunakan di semua tempat. Penerapan lokal berfokus pada
+        Sumatera Barat melalui Surau Shift untuk Tazkiyah dan Tan
+        Project untuk Khidmah.</p>
+        <p><strong>Hasil prototipe yang dituju.</strong> Seorang peserta
+        bisa memilih ranah, memahami pertanyaan belajar, memeriksa
+        sumber, mencoba satu tugas, membaca umpan balik, dan membawa
+        hasilnya ke percakapan dengan murabbi. Seorang penyunting bisa
+        menelusuri hubungan antara materi, sumber, dan catatan
+        pemeriksaan. Seorang programmer bisa menguji alur itu dari
+        beranda hingga penghapusan progres lokal.</p>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Untuk siapa</th>
+        <th>Bagian yang dapat dipakai</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Penyunting dan pengarah pendidikan</td>
+        <td>Arah, kurikulum, contoh pengalaman belajar, batas klaim, dan
+        gerbang publikasi</td>
+        </tr>
+        <tr class="even">
+        <td>Programmer dan perancang produk</td>
+        <td>Arsitektur, data, alur, layar, prioritas implementasi, serta
+        kriteria uji</td>
+        </tr>
+        <tr class="odd">
+        <td>Murabbi dan mitra percontohan</td>
+        <td>Peran pendamping, kelayakan kegiatan, catatan observasi, dan
+        evaluasi</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Dokumen ini menurunkan rancangan menjadi spesifikasi
+        prototipe. Status perizinan, kesahihan tiap materi, kesiapan
+        mitra, dan efektivitas pendidikan memerlukan pemeriksaan
+        masing-masing. <a href="../audit/index.html">Halaman audit dan
+        jejak revisi</a></p>
+        <h2 id="tujuan-dan-cakupan">Tujuan dan cakupan</h2>
+        <p><strong>Throwbadly Project</strong> menaungi rancangan
+        pendidikan <strong>Raudhah’s Dome Sumatera</strong>. Tujuannya
+        membimbing santri mengenal Allah dan menghambakan diri
+        kepada-Nya dengan <em>itqan</em>, dengan mengharap ridha Allah.
+        Dalam kegiatan belajar, <em>itqan</em> tampak pada ketelitian,
+        kesediaan menerima koreksi, dan perbaikan kerja. Murabbi
+        mendampingi peserta memahami sumber, berlatih adab, dan
+        mengerjakan sesuatu yang berguna bagi orang lain. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/THROWBADLY_PROJECT_CONCLUSION.md#1-tujuan-induk-pendidikan">Kesimpulan
+        Induk, bagian 1–3</a></p>
+        <p>Kitab IQRA’ menjadi landasan pandang. <strong>RSI (Rumah
+        Syariah Indonesia)</strong> adalah nama kurikulum integral dalam
+        konteks Indonesia. Prototipe menguji cara menyajikan,
+        mendampingi, dan menilai pembelajaran. Kesiapan lembaga,
+        kelayakan kegiatan, dan hasil belajar perlu dibuktikan melalui
+        peninjauan dan uji percontohan. An Nahl Minangkabau tercatat
+        sebagai lokasi percontohan yang direncanakan. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/R150_47_MASTER_BRANCH_HIERARCHY.md">Peta
+        koordinasi R150.47</a></p>
+        <table>
+        <colgroup>
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Jalur</th>
+        <th>Cakupan rancangan</th>
+        <th>Pengalaman peserta</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td><strong>Al Muddakir Academy</strong></td>
+        <td>Tahap <strong>IQRA’</strong> untuk semua tempat</td>
+        <td>Membaca dan mengamati sumber, mengajukan pertanyaan, lalu
+        menggunakan <strong>FAHM</strong> untuk memahami lewat ilmu
+        alat, penalaran, dan bukti.</td>
+        </tr>
+        <tr class="even">
+        <td><strong>Surau Shift</strong></td>
+        <td><strong>Tazkiyah</strong>, fokus lokal Sumatera Barat</td>
+        <td>Berlatih adab melalui keteladanan, dialog, refleksi
+        sukarela, dan bimbingan murabbi.</td>
+        </tr>
+        <tr class="odd">
+        <td><strong>Tan Project</strong></td>
+        <td><strong>Khidmah</strong>, fokus lokal Sumatera Barat</td>
+        <td>Menyepakati kebutuhan dengan pihak setempat, mengerjakan
+        karya atau pelayanan yang sesuai kemampuan, lalu meminta umpan
+        balik.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>IQRA’, FAHM, Tazkiyah, dan Khidmah dapat hadir bersama dalam
+        satu pengalaman belajar. Sebutan <strong>tahap IQRA’</strong>
+        menunjukkan pintu masuk Academy yang dapat digunakan dari mana
+        saja. Kegiatan lokal memerlukan kesiapan pendamping dan
+        kesepakatan dengan masyarakat. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/THROWBADLY_PROJECT_CONCLUSION.md#2-posisi-proyek">Kesimpulan
+        Induk, bagian 2–3</a></p>
+        <h2 id="lima-ranah-iqra">Lima Ranah IQRA’</h2>
+        <p>Ranah membantu peserta menemukan materi dan memilih cara
+        memeriksa pertanyaan. Satu objek dapat dikaji dari beberapa
+        ranah. Gunakan istilah berikut pada navigasi Academy.</p>
+        <table>
+        <colgroup>
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Ranah</th>
+        <th>Contoh materi</th>
+        <th>Cara memeriksa</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td><strong>Qauliyah</strong></td>
+        <td>Al-Qur’an dan tafsir, dengan <strong>Lughah</strong> di
+        bawah Al-Qur’an</td>
+        <td>Baca ayat dan konteksnya. Gunakan nahwu, sharaf, dan
+        balaghah dengan bimbingan guru yang sesuai.</td>
+        </tr>
+        <tr class="even">
+        <td><strong>Kauniyah</strong></td>
+        <td>Alam, misalnya tanah, tumbuhan, air, dan cahaya</td>
+        <td>Amati, ukur, bandingkan, dan catat ketidakpastian.</td>
+        </tr>
+        <tr class="odd">
+        <td><strong>Nafsiyah</strong></td>
+        <td>Hadis, sirah, dan keteladanan Nabi dalam susunan modul saat
+        ini</td>
+        <td>Periksa teks, riwayat, dan syarah bersama guru.</td>
+        </tr>
+        <tr class="even">
+        <td><strong>İjtimaiyah</strong></td>
+        <td>Masyarakat, sejarah, dan peradaban</td>
+        <td>Periksa konteks dokumen dan kesaksian yang diperoleh dengan
+        izin.</td>
+        </tr>
+        <tr class="odd">
+        <td><strong>Nizhamiyah</strong></td>
+        <td>Matematika, pola, ukuran, sistem, dan keteraturan</td>
+        <td>Jelaskan asumsi, perhitungan, serta alasan yang dapat
+        diperiksa ulang.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Audit masih mencatat perbedaan antara Master Plan yang
+        memberi ruang pada keteladanan Nabi di ranah
+        <strong>Nafsiyah</strong> dan M7-B yang membahas dimensi diri
+        manusia. Relasi istilah <strong>Nizhamiyah</strong> dan
+        <strong>Aqliyah</strong> juga terbuka. Simpan kedua catatan
+        dalam metadata editorial agar perubahan label katalog dapat
+        ditelusuri. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/THROWBADLY_PROJECT_CONCLUSION.md#4-arsitektur-m0m7">Kesimpulan
+        Induk, bagian 4</a></p>
+        <h2 id="alur-pembelajaran-dan-penilaian">Alur pembelajaran dan
+        penilaian</h2>
+        <ol type="1">
+        <li><strong>Mulai dari pertanyaan.</strong> Guru memilih satu
+        objek kajian (<em>mawḍū‘</em>) dan sudut tinjau
+        (<em>jihāt</em>). Peserta menyebutkan apa yang ingin diketahui,
+        misalnya apakah sumber mendukung dugaan tertentu.</li>
+        <li><strong>Telusuri bukti.</strong> Sebutkan sumber, lokasi
+        bagian yang relevan, dan pernyataan yang dapat didukung oleh
+        bagian tersebut. Catat bagian yang belum pasti.</li>
+        <li><strong>Rancang unit belajar.</strong> Pilih satu tujuan
+        yang dapat diamati. Susun pengalaman, dialog, latihan, refleksi
+        sukarela, atau khidmah sesuai umur, materi, dan kesiapan
+        peserta.</li>
+        <li><strong>Minta peserta menjelaskan dan memperbaiki.</strong>
+        Gunakan jawaban, produk kerja, atau demonstrasi yang dapat
+        dilihat untuk memberi umpan balik. Beri kesempatan memperbaiki
+        dan menunjukkan alasan di balik perubahan.</li>
+        <li><strong>Catat bahan yang perlu direvisi.</strong> Murabbi
+        memberi catatan tentang pertanyaan yang membingungkan, sumber
+        yang kurang jelas, dan cara memperbaiki unit.</li>
+        </ol>
+        <p>Arsitektur M0–M7 mencakup tata bukti (M0), cara mengkaji
+        objek (M1), struktur Knowledge Unit (M2), rancangan Learning
+        Unit (M3), hubungan rumah–murabbi–masyarakat (M4), teknologi
+        pendukung (M5), validasi (M6), dan audit klaim (M7). Template M3
+        memuat <strong>16 komponen</strong> yang dapat dikelompokkan
+        sebagai berikut.</p>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Kelompok</th>
+        <th>Komponen unit</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Identitas dan bukti</td>
+        <td>Identitas, Knowledge Unit, Source, Evidence, Provenance,
+        Validation</td>
+        </tr>
+        <tr class="even">
+        <td>Kerangka kajian</td>
+        <td>Mawḍū‘, Jihāt, Maḥmūl atau pernyataan tentang objek, Tujuan
+        Pembelajaran</td>
+        </tr>
+        <tr class="odd">
+        <td>Pengalaman</td>
+        <td>Story/Experience, Dialog, Reflection, Practice, Khidmah,
+        Assessment</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Lima aspek asesmen M3 ialah <strong>Pengetahuan, Pemahaman,
+        Refleksi, Praktik, dan Khidmah</strong>. Nilai bukti belajar
+        yang dapat diamati, seperti ketelitian mencatat, kejelasan
+        alasan, dan perbaikan setelah umpan balik. Refleksi pribadi
+        dapat dilewati atau diganti dengan catatan tentang cara
+        mengerjakan tugas. Iman, ketakwaan, keikhlasan, dan keadaan
+        batin berada di luar rubrik. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/THROWBADLY_PROJECT_CONCLUSION.md#5-kesimpulan-pedagogik">Kesimpulan
+        Induk, bagian 4–5</a></p>
+        <h2 id="dua-belas-siklus-tahun-pertama">Dua belas siklus tahun
+        pertama</h2>
+        <p>Judul dan urutan berikut mengikuti Master Plan Revisi 2.0, 21
+        November 2026, halaman 4–5 sebagaimana ditranskripsikan pada
+        Kesimpulan Induk. Siklus ini berstatus usulan yang menunggu
+        penyesuaian dengan umur peserta, kapasitas guru, konteks
+        setempat, dan kalender. Pilih satu siklus untuk uji awal dan
+        gunakan hasilnya saat meninjau siklus lain. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/THROWBADLY_PROJECT_CONCLUSION.md#6-kurikulum-tahun-pertama--12-siklus-lengkap-dan-terverifikasi-dari-sumber">Kesimpulan
+        Induk, bagian 6</a></p>
+        <table>
+        <colgroup>
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>No.</th>
+        <th>Judul siklus</th>
+        <th>Contoh kegiatan dari sumber</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>01</td>
+        <td><strong>Aku, guru, dan cara belajar</strong></td>
+        <td>Mengatakan “saya belum tahu”, bertanya, menjelaskan ulang
+        dan memperbaiki jawaban.</td>
+        </tr>
+        <tr class="even">
+        <td>02</td>
+        <td><strong>Daun, cahaya, dan air</strong></td>
+        <td>Memeriksa kondisi tanah sebelum memutuskan penyiraman.</td>
+        </tr>
+        <tr class="odd">
+        <td>03</td>
+        <td><strong>Bunyi, bahasa, dan makna</strong></td>
+        <td>Talaqqi dan perbaikan bacaan sesuai koreksi guru.</td>
+        </tr>
+        <tr class="even">
+        <td>04</td>
+        <td><strong>Rumah, keluarga, dan nagari</strong></td>
+        <td>Menolong pekerjaan yang memang diperlukan keluarga, dengan
+        umpan balik sukarela.</td>
+        </tr>
+        <tr class="odd">
+        <td>05</td>
+        <td><strong>Angka, bentuk, dan pola</strong></td>
+        <td>Mengukur rak menggunakan satuan konsisten dan mengecek
+        perbedaan hasil.</td>
+        </tr>
+        <tr class="even">
+        <td>06</td>
+        <td><strong>Hadis, kabar, dan kebenaran</strong></td>
+        <td>Memeriksa sumber perkataan yang dinisbatkan pada Nabi dan
+        membetulkan atribusi.</td>
+        </tr>
+        <tr class="odd">
+        <td>07</td>
+        <td><strong>Sawah, kebun, dan pangan</strong></td>
+        <td>Mendengar petani dengan izin, mengoreksi catatan, dan
+        menjaga amanah pangan.</td>
+        </tr>
+        <tr class="even">
+        <td>08</td>
+        <td><strong>Kisah Nabi, ulama, dan adab</strong></td>
+        <td>Menggunakan riwayat yang diperiksa lalu melatih amanah
+        seperti mengembalikan titipan.</td>
+        </tr>
+        <tr class="odd">
+        <td>09</td>
+        <td><strong>Permainan tradisional dan kebudayaan</strong></td>
+        <td>Bermain congkak dengan aturan dan giliran adil serta
+        hitungan yang jujur.</td>
+        </tr>
+        <tr class="even">
+        <td>10</td>
+        <td><strong>Langit, waktu, dan perubahan</strong></td>
+        <td>Mengamati bayang-bayang dan bersiap sesuai jadwal salat
+        pondok.</td>
+        </tr>
+        <tr class="odd">
+        <td>11</td>
+        <td><strong>Buku, novel, kaba, dan kreativitas</strong></td>
+        <td>Membaca sukarela, menyebut pengarang, dan membedakan fiksi
+        dari kisah faktual.</td>
+        </tr>
+        <tr class="even">
+        <td>12</td>
+        <td><strong>Masalah nyata yang dapat ditolong</strong></td>
+        <td>Mendengar kebutuhan warga, mengerjakan proyek kecil yang
+        aman, dan menanyakan manfaatnya.</td>
+        </tr>
+        </tbody>
+        </table>
+        <h2 id="contoh-unit-belajar-padang-longang">Contoh unit belajar
+        · Padang Longang</h2>
+        <p><strong>Pertanyaan peserta:</strong> Apa yang perlu diperiksa
+        sebelum mengusulkan percobaan kopi di bawah pinus?</p>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Bagian</th>
+        <th>Rancangan pengalaman belajar</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td><strong>Tujuan</strong></td>
+        <td>Peserta mencatat dua pertanyaan tentang kondisi lingkungan
+        dan menjelaskan bukti yang dibutuhkan untuk menjawabnya.</td>
+        </tr>
+        <tr class="even">
+        <td><strong>IQRA’ dan FAHM</strong></td>
+        <td>Baca studi kasus dengan guru. Telusuri perbedaan antara
+        temuan penelitian di lokasi lain, usulan kebijakan setempat, dan
+        kebutuhan bukti tentang cahaya, tanah, atau air di lokasi
+        ini.</td>
+        </tr>
+        <tr class="odd">
+        <td><strong>Tazkiyah · Surau Shift</strong></td>
+        <td>Latih menyimak, menunggu giliran, dan menyampaikan kembali
+        pendapat teman sebelum menanggapi. Beri pilihan untuk berdiskusi
+        dalam pasangan atau menulis tanggapan.</td>
+        </tr>
+        <tr class="even">
+        <td><strong>Khidmah · Tan Project</strong></td>
+        <td>Buat lembar usulan pertanyaan untuk diskusi warga dan
+        penyuluh. Murabbi memeriksa keamanan dan kelayakan sebelum
+        memberi tugas lapangan. Peserta dapat menyelesaikan kegiatan di
+        kelas menggunakan bahan yang disiapkan guru.</td>
+        </tr>
+        <tr class="odd">
+        <td><strong>Bukti belajar</strong></td>
+        <td>Peserta menyerahkan satu lembar yang membedakan pengamatan,
+        dugaan, dan hal yang perlu diperiksa. Murabbi memberi umpan
+        balik atas ketepatan sumber, hubungan bukti dengan kesimpulan,
+        dan perbaikan draf.</td>
+        </tr>
+        <tr class="even">
+        <td><strong>Batas kesimpulan</strong></td>
+        <td>Angka 75 ha dalam naskah usulan adalah luas kawasan kajian.
+        Luas penebangan, keberadaan program bioetanol, dan kelayakan
+        kopi seluruh kawasan memerlukan bukti setempat. Unit ini adalah
+        rancangan belajar dan belum menghasilkan data atau dampak
+        lapangan.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p><a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/khidmah-lingkungan/padang-longang/index.html">Studi
+        kasus Padang Longang</a> · <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/khidmah-lingkungan/padang-longang/usulan-kebijakan.md">Naskah
+        usulan kebijakan</a></p>
+        <h2 id="arsitektur-prototipe-dan-pilihan-media">Arsitektur
+        prototipe dan pilihan media</h2>
+        <p>Rancangan teknis memakai satu sumber konten yang ditinjau dan
+        memberi tiap media tanggung jawab yang jelas. Beranda web statis
+        yang sudah ada menjadi pintu masuk tahap IQRA’ untuk semua
+        tempat. Materi dapat disajikan di browser ponsel, di komputer
+        kelas, dalam paket luring, atau sebagai lembar belajar untuk
+        pendamping. Pilihan media mengikuti kebutuhan materi, perangkat
+        yang tersedia, akses internet, dan kemampuan tim merawatnya.</p>
+        <table>
+        <colgroup>
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Media</th>
+        <th>Fungsi awal</th>
+        <th>Syarat penerapan</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Web responsif</td>
+        <td>Katalog ranah, peta ilmu, rujukan, dan latihan yang sudah
+        tersedia</td>
+        <td>Berfungsi dengan tautan langsung serta tata letak ponsel.
+        Katalog dasar bisa dibuka tanpa JavaScript.</td>
+        </tr>
+        <tr class="even">
+        <td>Paket luring atau PWA</td>
+        <td>Membuka ulang paket materi yang sengaja disimpan pada
+        perangkat</td>
+        <td>Beri pilihan unduh, tampilkan edisi dan ukuran, dan uji
+        cache, pembaruan, serta pembukaan tanpa jaringan. PWA
+        membutuhkan HTTPS pada layanan publik.</td>
+        </tr>
+        <tr class="odd">
+        <td>Lembar cetak dan media kelas</td>
+        <td>Panduan murabbi, pertanyaan diskusi, praktik lokal, dan
+        alternatif saat perangkat terbatas</td>
+        <td>Gunakan ID dan edisi yang sama dengan materi digital.
+        Sediakan versi teks untuk informasi yang muncul pada ilustrasi
+        atau rekaman.</td>
+        </tr>
+        <tr class="even">
+        <td>Aplikasi perangkat atau media interaktif</td>
+        <td>Pengalaman yang membutuhkan kemampuan perangkat
+        tertentu</td>
+        <td>Pertimbangkan setelah uji lapangan menunjukkan kebutuhan.
+        Gunakan paket materi yang sama dan sediakan jalur alternatif
+        yang setara.</td>
+        </tr>
+        </tbody>
+        </table>
+        <h3 id="rute-dan-modul">Rute dan modul</h3>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Rute atau komponen</th>
+        <th>Keadaan dan tanggung jawab</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td><code>/</code> dan <code>/#peta-ilmu</code></td>
+        <td>Katalog IQRA’ yang ada. Tampilkan pilihan kartu/daftar,
+        filter ranah, pencarian, dan tautan ke peta ilmu.</td>
+        </tr>
+        <tr class="even">
+        <td><code>/al-muddakir-quran/</code> dan
+        <code>/al-muddakir-lughah/</code></td>
+        <td>Qauliyah. Katalog menempatkan Lughah di bawah Al-Qur’an dan
+        mempertahankan tautan langsung ke halaman Lughah.</td>
+        </tr>
+        <tr class="odd">
+        <td><code>/al-muddakir-alam/</code>,
+        <code>/al-muddakir-hadis/</code>,
+        <code>/al-muddakir-peradaban/</code>,
+        <code>/al-muddakir-matematika/</code></td>
+        <td>Peta materi Kauniyah, Nafsiyah, İjtimaiyah, dan Nizhamiyah
+        pada katalog. Status kandidat atau draf terlihat sebelum peserta
+        memilih materi.</td>
+        </tr>
+        <tr class="even">
+        <td><code>/al-muddakir-faculties/</code></td>
+        <td>Mesin uji untuk 9 unit pilot Alam, Peradaban, dan
+        Matematika. Pertahankan parameter fakultas/unit yang telah
+        dipakai oleh tautan peta.</td>
+        </tr>
+        <tr class="odd">
+        <td><code>/hurairah-world/</code></td>
+        <td>Media pengalaman dengan penyimpanan dunia permainan dan
+        service worker tersendiri. Integrasi materi perlu telaah per
+        unit.</td>
+        </tr>
+        <tr class="even">
+        <td><code>/audit/</code>, <code>/audit/#sumatera-barat</code>,
+        <code>/blueprint/</code>, <code>/open-knowledge/</code></td>
+        <td>Audit publik, keterangan jalur lokal Sumatera Barat,
+        blueprint, dan perpustakaan rujukan. Semua rute tetap dapat
+        dibuka tanpa akun.</td>
+        </tr>
+        <tr class="odd">
+        <td><code>/khidmah-lingkungan/padang-longang/</code></td>
+        <td>Studi kasus publik yang dapat ditautkan dari Tan Project.
+        Tugas lapangan dirancang dan didampingi secara lokal.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Usulan komponen program adalah katalog ranah, panel asal-usul
+        materi, penampil unit, mesin latihan lokal, serta pembuat paket
+        luring. Gunakan daftar katalog yang sama untuk navigasi kartu
+        dan daftar. Untuk rute lama, pertahankan nama file dan parameter
+        yang sudah dipublikasikan. Bila format materi berubah, gunakan
+        adaptor baca untuk paket lama dan uji tautan langsung sebelum
+        rilis.</p>
+        <h2 id="model-data-asal-usul-materi-dan-integrasi-m0m7">Model
+        data, asal-usul materi, dan integrasi M0–M7</h2>
+        <p>Simpan materi yang boleh dipublikasikan sebagai Markdown atau
+        JSON berversi. Validasi dan bentuk indeks saat menyiapkan rilis,
+        lalu hasilkan HTML yang dapat ditelusuri, paket JSON untuk media
+        interaktif, dan lembar siap cetak bila dibutuhkan. Mulai dengan
+        berkas yang sudah ada di
+        <code>knowledge-core/registry.json</code>,
+        <code>learning-core/pedagogy.json</code>, dan
+        <code>al-muddakir-faculties/curriculum.json</code>. Tautkan ID
+        yang sudah ada. Jika dua data berbeda, catat konflik dan pilih
+        sumber yang berwenang sebelum menyinkronkannya.</p>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Lapisan</th>
+        <th>Kontrak implementasi</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>M0 · Konstitusi ilmiah</td>
+        <td>Definisi jenis klaim dan sumbu status. Publikasi memakai
+        keputusan editorial yang terdokumentasi.</td>
+        </tr>
+        <tr class="even">
+        <td>M1 · Mesin ilmu</td>
+        <td>Catat objek kajian, sudut kajian, hal yang dinyatakan, dan
+        jalan memperoleh pengetahuan.</td>
+        </tr>
+        <tr class="odd">
+        <td>M2 · Arsitektur pengetahuan</td>
+        <td>Simpan unit pengetahuan ber-ID tetap, relasi bertipe, serta
+        bukti dan lokator untuk setiap relasi yang dinyatakan.</td>
+        </tr>
+        <tr class="even">
+        <td>M3 · Tarbiyah</td>
+        <td>Bentuk unit belajar dengan tujuan yang dapat diamati,
+        materi, praktik, umpan balik, dan rujukan ke unit
+        pengetahuan.</td>
+        </tr>
+        <tr class="odd">
+        <td>M4 · Ekosistem</td>
+        <td>Lampirkan panduan murabbi dan petunjuk pelaksanaan lokal
+        untuk aktivitas yang memerlukannya.</td>
+        </tr>
+        <tr class="even">
+        <td>M5 · Teknologi</td>
+        <td>Sajikan katalog, pencarian, dan paket materi dari korpus
+        yang haknya jelas. Pastikan kutipan dan asal-usul sumber tampil
+        pada layar terkait.</td>
+        </tr>
+        <tr class="odd">
+        <td>M6 · Validasi</td>
+        <td>Catat jenis pemeriksaan, edisi yang diperiksa, hasil,
+        tanggal, dan langkah tindak lanjut.</td>
+        </tr>
+        <tr class="even">
+        <td>M7 · Master audit</td>
+        <td>Rekam konflik, duplikasi, bukti yang kurang, dan koreksi.
+        Sediakan riwayat revisi bagi editor dan tautan audit publik yang
+        relevan.</td>
+        </tr>
+        </tbody>
+        </table>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Entitas</th>
+        <th>Bidang minimum</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td><code>Source</code></td>
+        <td>ID, judul, edisi, penerbit/pemilik, hak akses dan
+        penggunaan, URL publik jika tersedia</td>
+        </tr>
+        <tr class="even">
+        <td><code>Passage</code> dan <code>Evidence</code></td>
+        <td>ID potongan sumber dan lokator, lalu catatan bukti yang
+        menunjuk potongan tersebut dan menjelaskan relevansinya</td>
+        </tr>
+        <tr class="odd">
+        <td><code>Claim</code></td>
+        <td>Rumusan, objek/sudut/predikat, daftar ID bukti pendukung
+        atau pembanding, batas klaim, dan status</td>
+        </tr>
+        <tr class="even">
+        <td><code>KnowledgeUnit</code> dan <code>Relation</code></td>
+        <td>ID, ranah, topik, klaim terkait, jenis relasi, tujuan
+        relasi, dan lokator buktinya</td>
+        </tr>
+        <tr class="odd">
+        <td><code>LearningUnit</code></td>
+        <td>ID, versi, tautan ke unit pengetahuan, profil akses, dan 16
+        unsur M3</td>
+        </tr>
+        <tr class="even">
+        <td><code>Provenance</code>, <code>Validation</code>,
+        <code>ReferenceSet</code></td>
+        <td>Asal dan jejak perubahan, rekaman pemeriksaan beralasan, dan
+        himpunan rujukan yang digunakan</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Pisahkan <code>epistemicStatus</code> (A/B/C/Gap),
+        <code>auditStatus</code> (misalnya PENDING, SUPPORTED, atau
+        DISPUTED), <code>validationStatus</code> (misalnya UNVALIDATED
+        atau SOURCE_SUPPORTED), <code>editorialStatus</code> (draft,
+        under_review, approved, blocked), dan kode dokumen historis bila
+        relevan. Persetujuan editorial berlaku untuk edisi yang
+        ditinjau. Data publik hanya memuat bidang yang secara eksplisit
+        disetujui untuk publikasi. Tampilkan perbedaan yang tercatat,
+        seperti cakupan Nafsiyah dan istilah Nizhamiyah/Aqliyah, bersama
+        sumber dan tanggalnya.</p>
+        <p>Template unit M3 menyimpan identitas, Knowledge Unit, Source,
+        Evidence, Mawḍū‘, Jihāt, Maḥmūl, tujuan, cerita/pengalaman,
+        dialog, refleksi, praktik, khidmah, asesmen, provenance, dan
+        validasi. Hubungkan prasyarat yang bersifat saran dengan alasan
+        pedagogis. Versi baru mempertahankan ID jika bahan merujuk pada
+        unit yang sama.</p>
+        <h3 id="contoh-paket-minimal-untuk-pengujian">Contoh paket
+        minimal untuk pengujian</h3>
+        <p>Contoh berikut memakai data rekaan. Nilai status dan ID
+        berfungsi sebagai data latihan implementasi.</p>
+        <pre class="json"><code>{
+  &quot;schemaVersion&quot;: 1,
+  &quot;source&quot;: {
+    &quot;id&quot;: &quot;src-demo-01&quot;,
+    &quot;title&quot;: &quot;Lembar pengamatan rekaan&quot;,
+    &quot;edition&quot;: &quot;fixture-1&quot;,
+    &quot;rights&quot;: &quot;contoh asli untuk pengujian&quot;
+  },
+  &quot;passage&quot;: { &quot;id&quot;: &quot;ps-demo-01&quot;, &quot;sourceId&quot;: &quot;src-demo-01&quot;, &quot;locator&quot;: &quot;Tabel 1, baris 2–3&quot; },
+  &quot;evidence&quot;: { &quot;id&quot;: &quot;ev-demo-01&quot;, &quot;passageId&quot;: &quot;ps-demo-01&quot;, &quot;note&quot;: &quot;Dua pengukuran rekaan pada interval yang sama.&quot; },
+  &quot;claim&quot;: {
+    &quot;id&quot;: &quot;cl-demo-01&quot;,
+    &quot;text&quot;: &quot;Pada contoh rekaan, catatan kedua lebih tinggi daripada catatan pertama.&quot;,
+    &quot;evidenceIds&quot;: [&quot;ev-demo-01&quot;],
+    &quot;epistemicStatus&quot;: &quot;C&quot;,
+    &quot;auditStatus&quot;: &quot;PENDING&quot;,
+    &quot;validationStatus&quot;: &quot;UNVALIDATED&quot;,
+    &quot;editorialStatus&quot;: &quot;draft&quot;
+  },
+  &quot;knowledgeUnit&quot;: { &quot;id&quot;: &quot;ku-demo-01&quot;, &quot;realm&quot;: &quot;kauniyah&quot;, &quot;claimIds&quot;: [&quot;cl-demo-01&quot;] }
+}</code></pre>
+        <p>Validasi paket sebelum dirilis. Tolak ID ganda, rujukan
+        putus, nilai status di luar daftar, dan paket dengan versi skema
+        yang belum dapat dibaca. Tampilan publik memakai teks biasa dari
+        masukan yang belum dipercaya, tautan URL aman, dan HTML yang
+        telah disaring bila materi perlu format kaya. Data bukti atau
+        proses editorial yang sifatnya privat tidak masuk ke paket
+        distribusi.</p>
+        <h3 id="kontrak-antarmedia-yang-diusulkan">Kontrak antarmedia
+        yang diusulkan</h3>
+        <table>
+        <colgroup>
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Antarmuka</th>
+        <th>Data masuk</th>
+        <th>Hasil</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Indeks katalog</td>
+        <td>Versi paket, daftar ranah, judul, kata kunci, status, dan
+        tautan unit</td>
+        <td>Jelajah yang konsisten di web, paket luring, dan lembar
+        panduan.</td>
+        </tr>
+        <tr class="even">
+        <td>Pemuatan unit</td>
+        <td>ID dan versi unit, atau parameter lama dari URL</td>
+        <td>Materi, daftar referensi, latihan, dan alternatif teks.
+        Kesalahan pemuatan menghasilkan pesan dan jalan kembali.</td>
+        </tr>
+        <tr class="odd">
+        <td>Rekam kemajuan lokal</td>
+        <td>ID unit stabil, versi skema, dan keadaan latihan yang
+        dikenali</td>
+        <td>Progres di perangkat dapat dibaca kembali atau dihapus.
+        Penyimpanan yang gagal menghasilkan status yang jelas.</td>
+        </tr>
+        <tr class="even">
+        <td>Distribusi paket</td>
+        <td>Versi paket dan daftar berkas yang diizinkan</td>
+        <td>Paket utuh yang dapat diverifikasi sebelum diaktifkan dan
+        dapat dipakai ulang sesuai kemampuan medianya.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Terapkan batas cakupan cache per media dan gunakan nama cache
+        berversi. Uji satu perangkat dengan paket lama yang masih
+        tersimpan sebelum merilis versi baru. Bila media baru
+        membutuhkan layanan server, dokumentasikan kebutuhan itu serta
+        dampaknya pada pemeliharaan dan data peserta sebelum memilih
+        penyedia.</p>
+        <h2
+        id="pembelajaran-luring-aksesibilitas-dan-pelindungan-data">Pembelajaran
+        luring, aksesibilitas, dan pelindungan data</h2>
+        <p><strong>Alur peserta.</strong> Buka ranah atau unit melalui
+        URL langsung, baca tujuan dan sumber, lakukan latihan, lihat
+        umpan balik, lalu lanjut atau mulai ulang. Beri pengguna pilihan
+        untuk menyimpan kemajuan pada perangkat. Prototipe dapat
+        menyimpan ID unit, revisi materi, dan keadaan selesai/latihan
+        dicoba sebagai data lokal. Beri cara menghapusnya. Modul
+        komputer bersama perlu keterangan bahwa orang lain yang memakai
+        profil browser sama dapat melihat progres yang tersimpan.</p>
+        <p><strong>Ketahanan penyimpanan.</strong> Pembacaan progres
+        memeriksa versi skema dan tipe nilai, serta menggunakan data
+        awal yang aman jika penyimpanan diblokir atau rusak. Perbarui
+        progres memakai ID unit yang stabil. Jangan menimpa penyimpanan
+        permainan ketika memperbarui katalog atau mesin latihan. Untuk
+        paket luring, unduh aset lengkap sebelum menandai paket siap.
+        Simpan paket lama sampai pembaruan baru utuh, dan beri pilihan
+        kembali ke materi saat jaringan terputus.</p>
+        <p><strong>Aksesibilitas.</strong> Gunakan judul semantis,
+        urutan fokus, label formulir, kontras, teks alternatif, dan
+        status yang dapat dibaca pembaca layar. Izinkan pembesaran teks,
+        navigasi papan ketik, serta pilihan gerak minimum. Tandai blok
+        Arab dengan <code>lang="ar" dir="rtl"</code> dan pisahkan
+        fragmen Arab/Latin bila diperlukan dengan <code>bdi</code>. Uji
+        harakat, angka, tanda baca, salin-tempel, dan giliran fokus pada
+        browser ponsel serta desktop. Tambahkan transkrip untuk audio
+        dan alternatif teks untuk pengalaman interaktif.</p>
+        <p><strong>Privasi dan keamanan.</strong> Tahap awal berlangsung
+        tanpa akun publik, pelacakan iklan, lokasi presisi, foto
+        peserta, atau unggahan jurnal batin. Catatan pendampingan lokal
+        ditangani oleh pelaksana dengan akses terbatas dan jadwal
+        penghapusan yang jelas. Pengembang dapat memakai data rekaan
+        untuk pengujian. Pisahkan draf editorial dari direktori publik,
+        gunakan HTTPS untuk distribusi, dan uji apakah paket publik
+        hanya berisi materi yang telah disetujui. AI, bila dievaluasi
+        pada fase berikutnya, membantu pencarian atau penataan sumber
+        dengan tinjauan manusia dan tanpa memproses data pribadi
+        anak.</p>
+        <h2 id="uji-penerimaan-programmer">Uji penerimaan
+        programmer</h2>
+        <p>Tabel ini menetapkan kriteria untuk fitur yang dirancang.
+        Catat hasil per fitur saat implementasinya tersedia.</p>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Cerita penggunaan</th>
+        <th>Kriteria penerimaan</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Peserta ingin menemukan Lughah</td>
+        <td>Tautan Lughah muncul di bawah kartu Al-Qur’an. Pencarian
+        “nahwu” menemukan kartu terkait. Tampilan kartu dan daftar
+        membuka tujuan yang sama pada ponsel maupun desktop.</td>
+        </tr>
+        <tr class="even">
+        <td>Peserta membuka modul dari tautan guru</td>
+        <td>URL langsung membuka unit yang dituju. Bila ID tidak
+        dikenal, halaman menampilkan pesan dan tautan yang membawa
+        pengguna kembali ke katalog.</td>
+        </tr>
+        <tr class="odd">
+        <td>Peserta melanjutkan belajar dengan jaringan terbatas</td>
+        <td>Paket yang ditandai siap dapat dibuka ulang tanpa jaringan
+        dan menampilkan edisinya. Saat pengunduhan terputus, paket lama
+        tetap dapat dibuka.</td>
+        </tr>
+        <tr class="even">
+        <td>Peserta menggunakan browser bersama</td>
+        <td>Pemberitahuan penyimpanan lokal terlihat, penghapusan
+        progres bekerja, dan latihan tetap bisa dipakai ketika
+        penyimpanan dinonaktifkan.</td>
+        </tr>
+        <tr class="odd">
+        <td>Editor memperbaiki sumber</td>
+        <td>Rilis baru menampilkan edisi baru dan jejak koreksi.
+        Referensi yang putus atau materi tanpa izin publikasi gagal pada
+        pemeriksaan penerbitan.</td>
+        </tr>
+        <tr class="even">
+        <td>Peserta memakai papan ketik atau membaca Arab</td>
+        <td>Semua kontrol dapat dicapai dan dioperasikan, fokus
+        terlihat, isi prototipe terbaca pada lebar 320 piksel dan
+        pembesaran 200%, serta teks Arab tampil sesuai arah baca.</td>
+        </tr>
+        <tr class="odd">
+        <td>Murabbi hendak memakai panduan Sumatera Barat</td>
+        <td>Jalur Tazkiyah atau Khidmah memberi penjelasan lokal serta
+        bahan yang dapat dibaca/cetak tanpa membuat akun atau meminta
+        informasi pribadi peserta.</td>
+        </tr>
+        <tr class="even">
+        <td>Tim ingin merilis revisi</td>
+        <td>Tes modul yang ada, tautan, pembukaan luring, privasi paket,
+        dan uji browser lulus. Bukti teknis, editorial, dan uji terbatas
+        dicatat terpisah.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Jalankan <code>node al-muddakir-faculties/tests.mjs</code>
+        dan <code>node hurairah-world/tests.mjs</code> untuk regresi
+        yang sudah tersedia. Tambahkan pemeriksaan skema dan uji browser
+        sesuai perubahan nyata. Catat pada setiap kandidat rilis siapa
+        yang memeriksa, edisi yang diuji, perangkat/browser, hasil, dan
+        temuan yang masih terbuka.</p>
+        <p>Rujukan teknis mencakup <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/THROWBADLY_PROJECT_CONCLUSION.md">Kesimpulan
+        Induk Raudhah’s Dome</a> · <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/R129_INTEGRATION_CHECKPOINT.md">Checkpoint
+        R-129</a> · <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/R133_PEDAGOGY.md">Arsitektur
+        belajar R-133</a>.</p>
+        <h2 id="alur-layar-dan-paket-kerja-awal">Alur layar dan paket
+        kerja awal</h2>
+        <p>Gunakan alur <strong>Katalog → Unit → Latihan → Umpan balik →
+        Sumber dan koreksi</strong> untuk uji pertama. Tampilkan tujuan,
+        perkiraan kebutuhan alat, dan status penerbitan saat peserta
+        membuka unit. Simpan tautan langsung agar murabbi dapat
+        membagikan satu unit tanpa mengarahkan peserta kembali dari
+        beranda.</p>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Layar</th>
+        <th>Informasi dan tindakan utama</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Katalog IQRA’</td>
+        <td>Cari topik atau pilih ranah. Tampilkan satu kartu Al-Qur’an
+        dengan tautan tersendiri ke Lughah. Tampilan daftar dan kartu
+        memakai materi yang sama.</td>
+        </tr>
+        <tr class="even">
+        <td>Halaman unit</td>
+        <td>Judul, status, tujuan, pertanyaan pembuka, sumber beserta
+        lokator, pilihan baca/dengar bila tersedia, dan tombol mulai
+        latihan.</td>
+        </tr>
+        <tr class="odd">
+        <td>Latihan dan umpan balik</td>
+        <td>Instruksi, ruang jawaban yang sesuai, tombol kirim atau
+        periksa, alasan jawaban, dan pilihan coba lagi. Untuk tugas
+        terbuka, tampilkan pedoman menilai jawaban.</td>
+        </tr>
+        <tr class="even">
+        <td>Riwayat di perangkat</td>
+        <td>Daftar unit yang sudah dicoba, lanjutkan, dan hapus progres.
+        Tampilkan pesan jika penyimpanan tidak tersedia agar peserta
+        tahu bahwa sesi tidak tersimpan.</td>
+        </tr>
+        <tr class="odd">
+        <td>Jalur setempat</td>
+        <td>Kartu Surau Shift dan Tan Project di bagian Sumatera Barat.
+        Panduan jelaskan kesiapan, peran pendamping, alternatif di
+        kelas, dan tindak lanjut.</td>
+        </tr>
+        <tr class="even">
+        <td>Audit dan koreksi</td>
+        <td>Tanggal serta status dokumen, penjelasan yang dapat dibuka,
+        rujukan, tautan commit, dan cara menemukan revisi terbaru.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p><strong>Rilis uji pertama.</strong> Prioritaskan satu unit
+        utuh, satu contoh pemeriksaan sumber, satu latihan dengan umpan
+        balik, serta fitur mulai ulang. Setelah uji itu, pertimbangkan
+        paket luring versi uji, panduan cetak, dan satu kegiatan lokal
+        dengan pendamping. Video, permainan tambahan, aplikasi khusus,
+        dan alat AI menunggu kebutuhan yang didukung hasil uji.</p>
+        <h2 id="istilah-kerja">Istilah kerja</h2>
+        <ul>
+        <li><strong>Murabbi</strong> adalah pendamping belajar yang
+        menyiapkan sesi, mengamati pekerjaan peserta, dan memberi umpan
+        balik.</li>
+        <li><strong>Ilmu alat</strong> adalah perangkat untuk memahami
+        sumber, seperti nahwu, sharaf, balaghah, logika, dan metode
+        penelitian.</li>
+        <li><strong>Lokator</strong> adalah penunjuk bagian sumber,
+        seperti halaman, bab, ayat, atau nomor rekaman.</li>
+        <li><strong>Mawḍū‘, jihāt, dan maḥmūl</strong> masing-masing
+        menunjuk objek, sudut tinjau, serta hal yang dinyatakan tentang
+        objek.</li>
+        <li><strong>Unit pengetahuan</strong> menyimpan klaim, rujukan,
+        dan relasi. <strong>Unit belajar</strong> mengolahnya menjadi
+        tujuan, kegiatan, praktik, serta asesmen.</li>
+        <li><strong>Provenance</strong> adalah jejak asal dan perubahan
+        materi yang memungkinkan editor menemukan kembali sumber dan
+        keputusan.</li>
+        </ul>
+        <h2 id="brief-editorial-dan-kewenangan-penerbitan">Brief
+        editorial dan kewenangan penerbitan</h2>
+        <p>Gunakan bahasa Indonesia yang jelas bagi peserta didik,
+        pendamping, dan pembaca umum. Beri padanan sederhana saat
+        istilah seperti <em>murabbi</em>, <em>jihāt</em>, atau
+        <em>khidmah</em> muncul pertama kali. Sediakan tujuan, kegiatan,
+        cara mengetahui kemajuan, dan rujukan yang bisa ditelusuri pada
+        setiap halaman belajar. Tulis instruksi kegiatan dengan kata
+        kerja dan contoh yang dapat dilakukan oleh pembaca.</p>
+        <p>Pertahankan ejaan nama, teks Arab, tanda baca, dan atribusi
+        sesuai edisi sumber. Tampilkan terjemahan dan catatan editor
+        sebagai bagian berlabel. Keterangan ilustrasi, teks alternatif,
+        transkrip, atau takarir menjelaskan fungsi medianya. Contoh yang
+        dikarang untuk latihan diberi label <strong>simulasi</strong>.
+        Pada halaman terbuka, status draf, peninjauan, atau rilis tampak
+        bagi pembaca.</p>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Peran yang diusulkan</th>
+        <th>Tanggung jawab dan keputusan</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Pemilik program</td>
+        <td>Menetapkan tujuan, cakupan, dan prioritas. Memutuskan
+        kesiapan percontohan serta pencatatan keputusan bersama
+        penanggung jawab terkait.</td>
+        </tr>
+        <tr class="even">
+        <td>Editor penanggung jawab</td>
+        <td>Menjaga konsistensi istilah, keterbacaan, lisensi, dan
+        riwayat redaksi. Menetapkan status penerbitan setelah masukan
+        penelaah dituntaskan.</td>
+        </tr>
+        <tr class="odd">
+        <td>Penelaah bidang</td>
+        <td>Memeriksa teks, edisi, penafsiran, atau metode menurut
+        kompetensi. Mencatat klaim yang didukung, diperselisihkan, dan
+        menunggu sumber.</td>
+        </tr>
+        <tr class="even">
+        <td>Murabbi dan perancang pembelajaran</td>
+        <td>Menetapkan kecocokan usia, bantuan yang dibutuhkan peserta,
+        instruksi kegiatan, dan rubrik tindakan teramati. Menyesuaikan
+        kegiatan lokal bersama mitra.</td>
+        </tr>
+        <tr class="odd">
+        <td>Penanggung jawab perlindungan peserta</td>
+        <td>Menilai risiko kegiatan dan data, mengelola jalur pelaporan,
+        dan berwenang menangguhkan kegiatan jika perlindungan peserta
+        belum terpenuhi.</td>
+        </tr>
+        <tr class="even">
+        <td>Pengembang dan penguji</td>
+        <td>Menerjemahkan spesifikasi menjadi antarmuka, menguji isi,
+        aksesibilitas, penyimpanan, dan rute, serta mencatat commit dan
+        hasil pengujian.</td>
+        </tr>
+        <tr class="odd">
+        <td>Penanggung jawab rilis</td>
+        <td>Menerbitkan versi yang telah ditinjau, memeriksa halaman
+        yang diterbitkan, mencatat perubahan dan menyiapkan pemulihan
+        bila muncul masalah.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p><strong>Alur penerbitan yang diusulkan</strong></p>
+        <ol type="1">
+        <li>Editor mencatat edisi, lokator, pemegang hak, izin
+        penggunaan, dan tujuan pelajaran saat menerima materi.</li>
+        <li>Penulis membuat draf pelajaran. Penelaah bidang memeriksa
+        sumber dan bukti. Murabbi memeriksa kegiatan, bahasa, dan rubrik
+        untuk kelompok usia yang dituju.</li>
+        <li>Editor mencatat tanggapan dan keputusan atas catatan
+        penelaah. Klaim dengan bukti yang belum cukup diberi status yang
+        sesuai. Materi yang menunggu izin tetap berada di ruang kerja
+        terbatas.</li>
+        <li>Pengembang menyiapkan pratinjau. Penguji memeriksa versi
+        yang sama dengan yang akan diterbitkan, termasuk perangkat
+        sempit, keyboard, penyimpanan, dan navigasi.</li>
+        <li>Editor dan penanggung jawab rilis mencatat persetujuan
+        publikasi, versi, serta ruang lingkupnya. Simpan riwayat
+        perubahan dan sediakan jalur pelaporan koreksi. Jika ada
+        masalah, tandai materi untuk ditinjau ulang atau tarik versi
+        tersebut, catat alasannya, dan pulihkan versi yang aman.</li>
+        </ol>
+        <h2 id="kesiapan-produk-dan-urutan-pengerjaan">Kesiapan produk
+        dan urutan pengerjaan</h2>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Cakupan</th>
+        <th>Keadaan yang dapat diperiksa</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Beranda Academy dan audit</td>
+        <td>Prototipe web memuat katalog lima Ranah IQRA’, tautan Lughah
+        di bawah Al-Qur’an, dan catatan audit publik. Ketersediaan pada
+        domain tertentu diperiksa untuk tiap rilis.</td>
+        </tr>
+        <tr class="even">
+        <td>Materi Academy</td>
+        <td>Modul percontohan Alam, Peradaban, dan Matematika berisi
+        tiga contoh unit per bidang. Peta ilmu lain dan catatan sumber
+        mengikuti status draf serta penelaahan masing-masing.</td>
+        </tr>
+        <tr class="odd">
+        <td>Media dan penerapan lokal</td>
+        <td>Hurairah World tersedia sebagai media pengalaman, serta ada
+        studi kasus Padang Longang untuk latihan khidmah. Pelaksanaan
+        Surau Shift dan Tan Project di Sumatera Barat bergantung pada
+        rencana kegiatan, persetujuan mitra, dan kesiapan
+        pendamping.</td>
+        </tr>
+        <tr class="even">
+        <td>Sekolah dan kurikulum</td>
+        <td>Dua belas siklus Tahun Pertama adalah rancangan tematik. Uji
+        dengan peserta, penelaahan ahli, kurikulum operasional, dan
+        verifikasi status penyelenggara memiliki proses keputusan
+        tersendiri.</td>
+        </tr>
+        </tbody>
+        </table>
+        <table>
+        <colgroup>
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Tahap usulan</th>
+        <th>Hasil kerja</th>
+        <th>Syarat untuk melanjutkan</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>1. Siapkan landasan</td>
+        <td>Inventaris materi, status dan hak sumber, target peserta,
+        unit prioritas, dan pembagian tanggung jawab.</td>
+        <td>Penanggung jawab dan versi rujukan tercatat. Materi
+        prioritas memiliki lokator dan status yang bisa diperiksa.</td>
+        </tr>
+        <tr class="even">
+        <td>2. Buat prototipe baca dan belajar</td>
+        <td>Alur utuh dari katalog ke satu unit, contoh kegiatan, umpan
+        balik, serta tampilan sumber dan koreksi.</td>
+        <td>Alur selesai dengan keyboard dan layar kecil. Konten dan
+        penyimpanan berfungsi sesuai spesifikasi. Editor dan murabbi
+        menelaah unit yang diuji.</td>
+        </tr>
+        <tr class="odd">
+        <td>3. Uji terbatas dengan pendamping</td>
+        <td>Satu siklus yang disetujui, perangkat yang benar-benar
+        dipakai, kegiatan setempat yang aman, dan catatan evaluasi.</td>
+        <td>Penyelenggara, kesiapan pendamping, persetujuan peserta dan
+        wali sesuai kebutuhan, serta cara menghentikan kegiatan
+        ditetapkan.</td>
+        </tr>
+        <tr class="even">
+        <td>4. Perbaiki dan pilih media berikutnya</td>
+        <td>Revisi pelajaran, hasil uji perangkat, serta keputusan
+        mengenai web, luring, cetak, audio, atau media interaktif.</td>
+        <td>Tindak lanjut hasil uji tercatat. Media dipilih berdasarkan
+        kebutuhan belajar, akses, biaya pemeliharaan, keamanan, dan
+        kapasitas pendamping.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Jalankan pemeriksaan fakultas dan Hurairah World yang ada di
+        repositori saat perubahan menyentuh integrasi. Tambahkan uji
+        nyata untuk rute baru, tampilan kecil dan besar, penggunaan
+        keyboard, keterbacaan teks Arab, dan alur belajar pada perangkat
+        yang dituju. Simpan hasil uji bersama versi yang diuji.</p>
+        <h2 id="rencana-percontohan-dan-evaluasi">Rencana percontohan
+        dan evaluasi</h2>
+        <p>An Nahl Minangkabau disebut sebagai calon lokasi awal dalam
+        sumber. Konfirmasi mitra dan kesiapan sebelum menentukan usia,
+        jumlah peserta, durasi, dan kalender. Uji satu siklus terlebih
+        dahulu. Siapkan versi kegiatan yang dapat dilakukan dengan
+        pendamping tanpa gawai. Tentukan bukti yang diperlukan sebelum
+        kegiatan dimulai dan kumpulkan secukupnya sesuai persetujuan
+        yang berlaku.</p>
+        <table>
+        <colgroup>
+        <col style="width: 50%" />
+        <col style="width: 50%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Pertanyaan evaluasi</th>
+        <th>Bukti yang dapat dicatat</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Dapatkah peserta menemukan dan menyelesaikan tugas?</td>
+        <td>Keberhasilan tugas, hambatan navigasi, bantuan yang
+        diperlukan, dan jalur pengganti bila perangkat atau jaringan
+        bermasalah.</td>
+        </tr>
+        <tr class="even">
+        <td>Dapatkah peserta menjelaskan temuan?</td>
+        <td>Contoh jawaban awal dan akhir dengan tugas yang sepadan.
+        Catat sumber yang dipakai, alasan, dan revisi setelah umpan
+        balik.</td>
+        </tr>
+        <tr class="odd">
+        <td>Apakah murabbi dapat memandu sesi?</td>
+        <td>Durasi aktual, instruksi yang perlu diperjelas, kebutuhan
+        alat, serta titik yang menuntut bantuan tambahan.</td>
+        </tr>
+        <tr class="even">
+        <td>Apakah kegiatan lokal bermanfaat bagi penerima?</td>
+        <td>Masukan sukarela tentang kebutuhan, manfaat teramati, dan
+        rekomendasi perubahan dari mitra atau penerima.</td>
+        </tr>
+        <tr class="odd">
+        <td>Apakah materi layak diterbitkan ulang?</td>
+        <td>Temuan telaah sumber, isu aksesibilitas, masalah teknis, dan
+        catatan perlindungan peserta yang disimpan secara terbatas
+        sesuai kebutuhan.</td>
+        </tr>
+        </tbody>
+        </table>
+        <p>Saat melaporkan hasil, catat jumlah dan karakteristik umum
+        peserta, bentuk pendampingan, versi materi, dan keterbatasan
+        perbandingan. Jika menampilkan persentase, sertakan jumlah
+        pembaginya. Gunakan perubahan jawaban, penjelasan, atau
+        keterampilan yang dapat diamati sebagai bahan perbaikan.
+        Penilaian kadar iman, keikhlasan, atau keadaan batin berada di
+        luar rubrik.</p>
+        <h2 id="risiko-operasional-dan-perlindungan-peserta">Risiko
+        operasional dan perlindungan peserta</h2>
+        <table>
+        <colgroup>
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        <col style="width: 33%" />
+        </colgroup>
+        <thead>
+        <tr class="header">
+        <th>Risiko</th>
+        <th>Penanggung jawab usulan</th>
+        <th>Pengendalian</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="odd">
+        <td>Materi agama kehilangan konteks atau keliru dikutip</td>
+        <td>Editor dan penelaah bidang</td>
+        <td>Periksa edisi dan lokator, teks Arab, terjemahan, serta
+        batas penafsiran. Catat perbedaan yang relevan.</td>
+        </tr>
+        <tr class="even">
+        <td>Data pribadi peserta tersebar</td>
+        <td>Penanggung jawab perlindungan dan pengembang</td>
+        <td>Minimalkan data. Gunakan contoh fiktif dalam demo. Batasi
+        akses catatan yang diperlukan, tentukan masa simpan dan prosedur
+        penghapusan, serta jaga refleksi pribadi sebagai pilihan
+        sukarela.</td>
+        </tr>
+        <tr class="odd">
+        <td>Aktivitas lapangan membuka risiko fisik atau sosial</td>
+        <td>Murabbi, mitra lokal, dan penanggung jawab perlindungan</td>
+        <td>Tinjau lokasi dan tingkat pengawasan, pastikan kegiatan
+        sesuai usia dan sukarela, sediakan alternatif yang aman, dan
+        sepakati cara menghentikan kegiatan.</td>
+        </tr>
+        <tr class="even">
+        <td>Hak publikasi belum jelas</td>
+        <td>Editor dan penanggung jawab rilis</td>
+        <td>Catat hak untuk setiap teks terjemahan, ilustrasi, rekaman,
+        dan aset. Untuk materi terbatas, gunakan metadata atau rujukan
+        yang boleh dipublikasikan.</td>
+        </tr>
+        <tr class="odd">
+        <td>Hambatan perangkat dan akses</td>
+        <td>Pengembang dan perancang pembelajaran</td>
+        <td>Uji jaringan dan perangkat rendah, navigasi keyboard,
+        pembesaran layar, dan alternatif untuk audio atau video.</td>
+        </tr>
+        <tr class="even">
+        <td>Klaim kesiapan terlalu luas</td>
+        <td>Pemilik program dan editor</td>
+        <td>Cantumkan status berbeda untuk draf, persetujuan konten, uji
+        teknis, dan temuan belajar. Verifikasi status penyelenggara
+        sebelum memakai label operasional sekolah.</td>
+        </tr>
+        </tbody>
+        </table>
+        <h2 id="paket-serah-terima">Paket serah terima</h2>
+        <ul>
+        <li><strong>Untuk editor:</strong> naskah sumber dan versi
+        kerja, pedoman istilah, daftar status klaim, register sumber dan
+        hak, catatan telaah, contoh halaman yang siap diperiksa, serta
+        prosedur koreksi.</li>
+        <li><strong>Untuk programmer:</strong> peta rute dan kontrak
+        data, aset berizin beserta kredit, unit contoh tanpa data
+        pribadi, kriteria penerimaan, perintah build dan pengujian,
+        catatan kompatibilitas, serta riwayat rilis dan pemulihan.</li>
+        <li><strong>Untuk murabbi dan mitra lokal:</strong> tujuan sesi,
+        panduan kegiatan cetak atau digital, rubrik tindakan yang bisa
+        diamati, kebutuhan tempat dan perlengkapan, serta jalur umpan
+        balik dan penghentian kegiatan.</li>
+        <li><strong>Untuk pemilik program:</strong> daftar keputusan,
+        pekerjaan terbuka beserta penanggung jawab, status penerbitan,
+        batas layanan, dan kriteria untuk memutuskan kelanjutan setelah
+        evaluasi.</li>
+        </ul>
+        <h2 id="rujukan-dan-pemeliharaan-dokumen">Rujukan dan
+        pemeliharaan dokumen</h2>
+        <ol type="1">
+        <li><em>Kesimpulan Induk Raudhah’s Dome Sumatera</em> v1.0, 23
+        November 2026. Rujukan publik untuk Master Plan Revisi 2.0,
+        urutan 12 tema, M0–M7, dan register temuan. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/THROWBADLY_PROJECT_CONCLUSION.md">Dokumen</a></li>
+        <li>R150.45G dan R150.51N, 28 November 2026. Status naskah dan
+        checkpoint antarcabang. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/59f42db5589eb644268bf685c35984d218fb8066/docs/R150_45G_MASTER_BOOK_FAMILY_SOURCE_REGISTER.md">Register
+        naskah</a> · <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/59f42db5589eb644268bf685c35984d218fb8066/docs/R150_51N_CONTEXTUAL_COMMIT_CHECKPOINT.md">Checkpoint</a></li>
+        <li>R-129 dan implementasi Academy. Rujukan untuk contoh materi,
+        status percontohan, dan katalog yang ada. <a
+        href="https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/docs/R129_INTEGRATION_CHECKPOINT.md">Checkpoint
+        R-129</a> · <a href="../index.html">Beranda Academy</a></li>
+        <li>Arah produk pada edisi ini mengikuti penempatan yang diminta
+        untuk Throwbadly Project, tahap IQRA’ Academy untuk semua
+        tempat, serta fokus Surau Shift dan Tan Project di Sumatera
+        Barat. Catat perubahan keputusan bersama tanggal, versi dokumen,
+        dan sumber saat edisi berikutnya disusun.</li>
+        </ol>
+        <p><strong>Pembaruan edisi web.</strong> Edit naskah Markdown
+        sebagai sumber bersama. Jalankan perintah berikut dari root
+        repositori untuk menyelaraskan halaman web dan daftar
+        isinya.</p>
+        <pre class="sh"><code>pandoc --standalone --toc --toc-depth=2 --no-highlight \
+  --template=docs/blueprint.html.template \
+  --output=blueprint/index.html docs/BLUEPRINT_RAUDHAHS_DOME_SUMATERA.md</code></pre>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
