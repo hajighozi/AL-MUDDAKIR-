@@ -1,0 +1,32 @@
+Al Muddakir Academy – sumber komponen visual
+
+Struktur kepala dan isi kartu ranah di index.html diadaptasi dari kartu
+kursus The Odin Project. Templat ERB dan kelas Tailwind diterjemahkan ke
+HTML dan CSS statis, dengan warna, ikon, tautan, dan isi Al Muddakir.
+
+Sumber:
+https://github.com/TheOdinProject/theodinproject/blob/fd37af63e5ae7f789339a47929298ebb1f902ff8/app/views/courses/_course.html.erb
+
+Lisensi sumber:
+
+MIT License
+
+Copyright (c) 2020 The Odin Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
