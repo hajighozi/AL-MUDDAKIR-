@@ -1,0 +1,43 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.webmanifest"><title>Al Muddakir · Qauliyah · Tajwid</title>
+<style>
+:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:640px;margin:auto;padding:16px}
+.card,details{border:1px solid #8886;border-radius:10px;padding:12px;margin:10px 0}
+.ar{font-size:1.9rem;line-height:2;direction:rtl}button{font-size:1rem;padding:10px 12px;margin:4px}.note{opacity:.7;font-size:.85rem}summary{font-weight:600}
+</style></head><body>
+<h1>Tajwid: Nun Sukun & Tanwin</h1>
+<p class="note">Al Muddakir · Qauliyah · Draf, belum ditinjau guru. Praktikkan dengan talaqqi.</p>
+<h2>1. Pelajari</h2><div id="list"></div>
+<details><summary>Pengecualian penting</summary><ul id="exc"></ul></details>
+<div class="card"><h2>2. Latihan Hukum</h2><p>Hukum nun sukun atau tanwin pada lafaz ini?</p><p class="ar" id="q" lang="ar"></p><div id="opts"></div><p id="fb" role="status"></p><p id="prog"></p><button id="next">Berikutnya</button></div>
+<div class="card"><h2>3. Kartu Makhraj</h2><p>Ucapkan hurufnya, lalu pilih tempat keluarnya.</p><p class="ar" id="q2" lang="ar"></p><div id="opts2"></div><p id="fb2" role="status"></p><p>Poin Sarang: <b id="score">0</b></p><button id="next2">Kartu berikutnya</button>
+<p class="note">Alif sebagai huruf mad keluar dari jauf; ghunnah dari khaisyum.</p></div>
+<div class="card"><h2>4. Rekam & Simak</h2><button id="rec">Mulai rekam</button><p id="rs" role="status"></p><audio id="play" controls hidden></audio><p class="note">Rekaman tidak diunggah. Penilaian tetap oleh guru.</p></div>
+<script src="data.js"></script>
+<script>
+const $=id=>document.getElementById(id),el=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
+$("list").innerHTML=RULES.map(r=>`<details><summary>${r.name}</summary><p class="ar" lang="ar">${r.letters}</p><p>${r.how}</p><p class="ar" lang="ar">${r.ex.join(" ، ")}</p></details>`).join("");
+EXCEPTIONS.forEach(t=>$("exc").append(el("li",t)));
+const ALL=RULES.flatMap(r=>r.ex.map(x=>({x,r})));
+let deck=[],cur,done,n=0,ok=0,first;
+function ask(){if(!deck.length){deck=[...ALL].sort(()=>Math.random()-.5);n=ok=0}cur=deck.pop();done=false;first=true;$("q").textContent=cur.x;$("fb").textContent="";show()}
+function show(){$("prog").textContent=`Benar pada percobaan pertama: ${ok} dari ${n}`}
+RULES.forEach(r=>{const b=el("button",r.name);b.onclick=()=>{if(done)return;const good=r===cur.r;if(first){n++;if(good)ok++;first=false;show()}done=good;$("fb").textContent=good?"Benar. "+r.how:"Belum tepat, coba lagi."};$("opts").append(b)});
+$("next").onclick=ask;ask();
+const LET=Object.values(AREAS).join(" ").split(" ");
+const pts=l=>+Object.keys(POINTS).find(k=>POINTS[k].split(" ").includes(l));
+let c2,done2,score=0;
+function card(){c2=LET[Math.random()*LET.length|0];done2=false;$("q2").textContent=c2;$("fb2").textContent=""}
+Object.entries(AREAS).forEach(([name,ls])=>{const b=el("button",name);b.onclick=()=>{if(done2)return;if(ls.split(" ").includes(c2)){done2=true;score+=pts(c2);$("score").textContent=score;$("fb2").textContent="Benar."}else $("fb2").textContent="Belum tepat, coba lagi."};$("opts2").append(b)});
+$("next2").onclick=card;card();
+let mr;
+$("rec").onclick=async()=>{
+ if(mr&&mr.state==="recording"){mr.stop();return}
+ $("rec").disabled=true;
+ try{const st=await navigator.mediaDevices.getUserMedia({audio:true}),parts=[];
+  mr=new MediaRecorder(st);mr.ondataavailable=e=>parts.push(e.data);
+  mr.onstop=()=>{$("play").src=URL.createObjectURL(new Blob(parts,{type:mr.mimeType}));$("play").hidden=false;$("rec").textContent="Mulai rekam";$("rs").textContent="";st.getTracks().forEach(t=>t.stop())};
+  mr.start();$("rec").textContent="Selesai";$("rs").textContent="Merekam…"}
+ catch(e){$("rs").textContent="Mikrofon tidak bisa dipakai."}
+ $("rec").disabled=false;
+};
+</script><script src="progress.js"></script></body></html>
